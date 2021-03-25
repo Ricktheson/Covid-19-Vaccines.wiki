@@ -1,0 +1,1 @@
+This is a wikipage to show all the bugs and issues present in the website
